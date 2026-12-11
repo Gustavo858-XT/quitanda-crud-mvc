@@ -96,8 +96,8 @@ crud_mvc_funcional/
 
 ### Links para abrir os diagramas direto no draw.io
 
--https://drive.google.com/file/d/1cxUtcUWRox7gYG_08544nTxkytM6H-xC/view?usp=sharing
-https://drive.google.com/file/d/1rHwv4jfsg0hNBVZkjqrZxhURnHDF6ZQY/view?usp=sharing
+https://app.diagrams.net/#G1rHwv4jfsg0hNBVZkjqrZxhURnHDF6ZQY#%7B%22pageId%22%3A%22d1%22%7D
+https://app.diagrams.net/#G1cxUtcUWRox7gYG_08544nTxkytM6H-xC#%7B%22pageId%22%3A%22d1%22%7D
 
 | Artefato | Arquivo |
 |---|---|
