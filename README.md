@@ -96,7 +96,12 @@ crud_mvc_funcional/
 
 ### Links para abrir os diagramas direto no draw.io
 
+**Diagrama de casos de uso:**
+
 https://app.diagrams.net/#G1rHwv4jfsg0hNBVZkjqrZxhURnHDF6ZQY#%7B%22pageId%22%3A%22d1%22%7D
+
+**Diagrama de Atividade:**
+
 https://app.diagrams.net/#G1cxUtcUWRox7gYG_08544nTxkytM6H-xC#%7B%22pageId%22%3A%22d1%22%7D
 
 | Artefato | Arquivo |
