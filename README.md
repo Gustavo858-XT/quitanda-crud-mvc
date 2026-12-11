@@ -3,7 +3,7 @@
 Avaliação Paralela – Programação I
 IF Baiano – Campus Senhor do Bonfim – Curso Técnico em Informática
 
-**Aluno(a):** _seu nome aqui_
+**Aluno Gustavo dos Santos Oliveira
 
 ---
 
